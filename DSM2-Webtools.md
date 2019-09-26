@@ -9,7 +9,7 @@ Finally, all the code for this effort is checked in to github (https://github.co
 
 
 # Download
-The tool itself is available for [download as a zip file](https://drive.google.com/open?id=0B11r27m0Fy0fazBsMTdmUXEzNGc). Instructions are [here](https://drive.google.com/open?id=1hrjjuBnCil8WMldHrRZAys5b8Rih1SfZO4h0WTdrAMU)
+The tool itself is available for [download as a zip file](https://data.cnra.ca.gov/dataset/dsm2-animator). Instructions are [here](https://drive.google.com/open?id=1hrjjuBnCil8WMldHrRZAys5b8Rih1SfZO4h0WTdrAMU)
 
 # Demo
 A demo site is available [here](http://dsm2web.water.ca.gov)
